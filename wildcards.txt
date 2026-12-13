@@ -349,7 +349,6 @@ amazon.bmoattachments.org
 amazon.bo
 amazon.boats
 amazon.bolt.host
-amazon.bona.jp
 amazon.bonto.page
 amazon.book.online
 amazon.boomla.net
@@ -731,6 +730,7 @@ amazon.domains
 amazon.download
 amazon.draftbit.dev
 amazon.draftbit.page
+amazon.drayddns.com
 amazon.drr.ac
 amazon.duckdns.org
 amazon.durban
@@ -2383,6 +2383,7 @@ amazon.uz.ua
 amazon.v0.build
 amazon.vacations
 amazon.val.run
+amazon.vc
 amazon.vegas
 amazon.ventures
 amazon.vercel.app
@@ -3265,7 +3266,6 @@ aqora.naiad.mel.cloudlets.com.au
 aqora.naiad.merck
 aqora.naiad.metaaiusercontent.com
 aqora.naiad.meteorapp.com
-aqora.naiad.mil.tm
 aqora.naiad.minisite.ms
 aqora.naiad.mkm.fan
 aqora.naiad.mocha.app
@@ -3278,6 +3278,7 @@ aqora.naiad.musician.io
 aqora.naiad.my.be
 aqora.naiad.my.canva.site
 aqora.naiad.my.canvasite.cn
+aqora.naiad.my.id
 aqora.naiad.myamaze.net
 aqora.naiad.mybox.company
 aqora.naiad.mybox.me
@@ -3540,6 +3541,7 @@ aqora.naiad.s3-accesspoint.ap-southeast-5.amazonaws.com
 aqora.naiad.s3-accesspoint.ca-central-1.amazonaws.com
 aqora.naiad.s3-accesspoint.ca-west-1.amazonaws.com
 aqora.naiad.s3-accesspoint.cn-north-1.amazonaws.com.cn
+aqora.naiad.s3-accesspoint.cn-northwest-1.amazonaws.com.cn
 aqora.naiad.s3-accesspoint.dualstack.af-south-1.amazonaws.com
 aqora.naiad.s3-accesspoint.dualstack.ap-east-1.amazonaws.com
 aqora.naiad.s3-accesspoint.dualstack.ap-northeast-1.amazonaws.com
@@ -5074,8 +5076,6 @@ askteamclean.s3-accesspoint.ap-northeast-1.amazonaws.com
 askteamclean.s3-accesspoint.ap-northeast-2.amazonaws.com
 askteamclean.s3-accesspoint.ap-northeast-3.amazonaws.com
 askteamclean.s3-accesspoint.ap-south-1.amazonaws.com
-askteamclean.s3-accesspoint.ap-south-2.amazonaws.com
-askteamclean.s3-accesspoint.ap-southeast-1.amazonaws.com
 askteamclean.s3-accesspoint.ap-southeast-2.amazonaws.com
 askteamclean.s3-accesspoint.ap-southeast-3.amazonaws.com
 askteamclean.s3-accesspoint.ap-southeast-4.amazonaws.com
@@ -5091,8 +5091,6 @@ askteamclean.s3-accesspoint.dualstack.ap-northeast-2.amazonaws.com
 askteamclean.s3-accesspoint.dualstack.ap-northeast-3.amazonaws.com
 askteamclean.s3-accesspoint.dualstack.ap-south-1.amazonaws.com
 askteamclean.s3-accesspoint.dualstack.ap-south-2.amazonaws.com
-askteamclean.s3-accesspoint.dualstack.ap-southeast-1.amazonaws.com
-askteamclean.s3-accesspoint.dualstack.ap-southeast-2.amazonaws.com
 askteamclean.s3-accesspoint.dualstack.ap-southeast-3.amazonaws.com
 askteamclean.s3-accesspoint.dualstack.ap-southeast-4.amazonaws.com
 askteamclean.s3-accesspoint.dualstack.ap-southeast-5.amazonaws.com
@@ -5181,8 +5179,6 @@ askteamclean.s3-object-lambda.ap-northeast-1.amazonaws.com
 askteamclean.s3-object-lambda.ap-northeast-2.amazonaws.com
 askteamclean.s3-object-lambda.ap-northeast-3.amazonaws.com
 askteamclean.s3-object-lambda.ap-south-1.amazonaws.com
-askteamclean.s3-object-lambda.ap-south-2.amazonaws.com
-askteamclean.s3-object-lambda.ap-southeast-1.amazonaws.com
 askteamclean.s3-object-lambda.ap-southeast-2.amazonaws.com
 askteamclean.s3-object-lambda.ap-southeast-3.amazonaws.com
 askteamclean.s3-object-lambda.ap-southeast-4.amazonaws.com
@@ -5231,8 +5227,6 @@ askteamclean.s3-website.ap-northeast-1.amazonaws.com
 askteamclean.s3-website.ap-northeast-2.amazonaws.com
 askteamclean.s3-website.ap-northeast-3.amazonaws.com
 askteamclean.s3-website.ap-south-1.amazonaws.com
-askteamclean.s3-website.ap-south-2.amazonaws.com
-askteamclean.s3-website.ap-southeast-1.amazonaws.com
 askteamclean.s3-website.ap-southeast-2.amazonaws.com
 askteamclean.s3-website.ap-southeast-3.amazonaws.com
 askteamclean.s3-website.ap-southeast-4.amazonaws.com
@@ -5247,9 +5241,6 @@ askteamclean.s3-website.dualstack.ap-northeast-1.amazonaws.com
 askteamclean.s3-website.dualstack.ap-northeast-2.amazonaws.com
 askteamclean.s3-website.dualstack.ap-northeast-3.amazonaws.com
 askteamclean.s3-website.dualstack.ap-south-1.amazonaws.com
-askteamclean.s3-website.dualstack.ap-south-2.amazonaws.com
-askteamclean.s3-website.dualstack.ap-southeast-1.amazonaws.com
-askteamclean.s3-website.dualstack.ap-southeast-2.amazonaws.com
 askteamclean.s3-website.dualstack.ap-southeast-3.amazonaws.com
 askteamclean.s3-website.dualstack.ap-southeast-4.amazonaws.com
 askteamclean.s3-website.dualstack.ap-southeast-5.amazonaws.com
@@ -5305,9 +5296,6 @@ askteamclean.s3.ap-northeast-1.amazonaws.com
 askteamclean.s3.ap-northeast-2.amazonaws.com
 askteamclean.s3.ap-northeast-3.amazonaws.com
 askteamclean.s3.ap-south-1.amazonaws.com
-askteamclean.s3.ap-south-2.amazonaws.com
-askteamclean.s3.ap-southeast-1.amazonaws.com
-askteamclean.s3.ap-southeast-2.amazonaws.com
 askteamclean.s3.ap-southeast-3.amazonaws.com
 askteamclean.s3.ap-southeast-4.amazonaws.com
 askteamclean.s3.ap-southeast-5.amazonaws.com
@@ -5322,8 +5310,6 @@ askteamclean.s3.dualstack.ap-northeast-2.amazonaws.com
 askteamclean.s3.dualstack.ap-northeast-3.amazonaws.com
 askteamclean.s3.dualstack.ap-south-1.amazonaws.com
 askteamclean.s3.dualstack.ap-south-2.amazonaws.com
-askteamclean.s3.dualstack.ap-southeast-1.amazonaws.com
-askteamclean.s3.dualstack.ap-southeast-2.amazonaws.com
 askteamclean.s3.dualstack.ap-southeast-3.amazonaws.com
 askteamclean.s3.dualstack.ap-southeast-4.amazonaws.com
 askteamclean.s3.dualstack.ap-southeast-5.amazonaws.com
@@ -6664,6 +6650,7 @@ authenticbeautyconcept.s3-accesspoint.ap-southeast-5.amazonaws.com
 authenticbeautyconcept.s3-accesspoint.ca-central-1.amazonaws.com
 authenticbeautyconcept.s3-accesspoint.ca-west-1.amazonaws.com
 authenticbeautyconcept.s3-accesspoint.cn-north-1.amazonaws.com.cn
+authenticbeautyconcept.s3-accesspoint.cn-northwest-1.amazonaws.com.cn
 authenticbeautyconcept.s3-accesspoint.dualstack.af-south-1.amazonaws.com
 authenticbeautyconcept.s3-accesspoint.dualstack.ap-east-1.amazonaws.com
 authenticbeautyconcept.s3-accesspoint.dualstack.ap-northeast-1.amazonaws.com
@@ -11367,7 +11354,6 @@ cbre.mel.cloudlets.com.au
 cbre.merck
 cbre.metaaiusercontent.com
 cbre.meteorapp.com
-cbre.mil.tm
 cbre.minisite.ms
 cbre.mk
 cbre.mkm.fan
@@ -12263,7 +12249,6 @@ cbre.work
 cbre.wpenginepowered.com
 cbre.ws
 cbre.www.ck
-cbre.wwxx.uk
 cbre.x443.pw
 cbre.xmit.co
 cbre.xmit.dev
@@ -13011,7 +12996,6 @@ ceresit.mel.cloudlets.com.au
 ceresit.merck
 ceresit.metaaiusercontent.com
 ceresit.meteorapp.com
-ceresit.mil.tm
 ceresit.minisite.ms
 ceresit.mk
 ceresit.mkm.fan
@@ -13883,6 +13867,7 @@ ceresit.wordsmithmcpcontent.com
 ceresit.wpenginepowered.com
 ceresit.ws
 ceresit.www.ck
+ceresit.wwxx.uk
 ceresit.x443.pw
 ceresit.xmit.co
 ceresit.xmit.dev
@@ -14671,7 +14656,6 @@ cpqcorp.mel.cloudlets.com.au
 cpqcorp.merck
 cpqcorp.metaaiusercontent.com
 cpqcorp.meteorapp.com
-cpqcorp.mil.tm
 cpqcorp.minisite.ms
 cpqcorp.mkm.fan
 cpqcorp.mocha.app
@@ -15523,6 +15507,7 @@ cpqcorp.wordsmithmcpcontent.com
 cpqcorp.wpenginepowered.com
 cpqcorp.ws
 cpqcorp.www.ck
+cpqcorp.wwxx.uk
 cpqcorp.x443.pw
 cpqcorp.xmit.co
 cpqcorp.xmit.dev
@@ -16089,8 +16074,6 @@ henkelgroup.cloud
 henkelgroup.net
 henkelhomecare.co.kr
 henkelna.com
-here.com
-hereapi.com
 hertz.com
 hertz.io
 hey.com
@@ -18789,6 +18772,7 @@ hpqcorp.s3-website.eu-central-2.amazonaws.com
 hpqcorp.s3-website.eu-north-1.amazonaws.com
 hpqcorp.s3-website.eu-south-1.amazonaws.com
 hpqcorp.s3-website.eu-south-2.amazonaws.com
+hpqcorp.s3-website.eu-west-1.amazonaws.com
 hpqcorp.s3-website.eu-west-2.amazonaws.com
 hpqcorp.s3-website.eu-west-3.amazonaws.com
 hpqcorp.s3-website.fr-par.scw.cloud
@@ -19176,6 +19160,7 @@ hpqcorp.wordsmithmcpcontent.com
 hpqcorp.wpenginepowered.com
 hpqcorp.ws
 hpqcorp.www.ck
+hpqcorp.wwxx.uk
 hpqcorp.x443.pw
 hpqcorp.xmit.co
 hpqcorp.xmit.dev
@@ -19928,6 +19913,7 @@ indola.mel.cloudlets.com.au
 indola.merck
 indola.metaaiusercontent.com
 indola.meteorapp.com
+indola.mil.tm
 indola.minisite.ms
 indola.mkm.fan
 indola.mocha.app
@@ -20792,6 +20778,7 @@ indola.wordsmithmcpcontent.com
 indola.wpenginepowered.com
 indola.ws
 indola.www.ck
+indola.wwxx.uk
 indola.x443.pw
 indola.xmit.co
 indola.xmit.dev
@@ -21691,7 +21678,6 @@ mercadolibreexperience.com.emrnotebooks-prod.ap-southeast-2.amazonaws.com
 mercadolibreexperience.com.emrnotebooks-prod.ap-southeast-3.amazonaws.com
 mercadolibreexperience.com.emrnotebooks-prod.ap-southeast-4.amazonaws.com
 mercadolibreexperience.com.emrnotebooks-prod.ca-central-1.amazonaws.com
-mercadolibreexperience.com.emrnotebooks-prod.cn-north-1.amazonaws.com.cn
 mercadolibreexperience.com.emrnotebooks-prod.cn-northwest-1.amazonaws.com.cn
 mercadolibreexperience.com.emrnotebooks-prod.eu-central-1.amazonaws.com
 mercadolibreexperience.com.emrnotebooks-prod.eu-central-2.amazonaws.com
@@ -26887,6 +26873,7 @@ nimblestorage.mel.cloudlets.com.au
 nimblestorage.merck
 nimblestorage.metaaiusercontent.com
 nimblestorage.meteorapp.com
+nimblestorage.mil.tm
 nimblestorage.minisite.ms
 nimblestorage.mkm.fan
 nimblestorage.mocha.app
@@ -27250,6 +27237,7 @@ nimblestorage.s3-fips.us-gov-east-1.amazonaws.com
 nimblestorage.s3-fips.us-gov-west-1.amazonaws.com
 nimblestorage.s3-fips.us-west-1.amazonaws.com
 nimblestorage.s3-fips.us-west-2.amazonaws.com
+nimblestorage.s3-me-south-1.amazonaws.com
 nimblestorage.s3-object-lambda.af-south-1.amazonaws.com
 nimblestorage.s3-object-lambda.ap-east-1.amazonaws.com
 nimblestorage.s3-object-lambda.ap-northeast-1.amazonaws.com
@@ -27755,9 +27743,7 @@ nimblestorage.zeabur.app
 nimblestorage.zite.so
 nimblestorage.ztna-dingtalk.com
 nimblestorage.zzo.kr
-ninjakiwi.me
 niumba.com
-nkstatic.com
 nmfn.com
 nml.com
 nnip.com
@@ -28613,6 +28599,7 @@ pattex.mel.cloudlets.com.au
 pattex.merck
 pattex.metaaiusercontent.com
 pattex.meteorapp.com
+pattex.mil.tm
 pattex.minisite.ms
 pattex.mkm.fan
 pattex.mocha.app
@@ -29530,12 +29517,6 @@ perfectinfoapi.net
 perfectinformation.com
 persil.de
 persillaundry.com
-personio-dev.com
-personio-internal.de
-personio.com
-personio.de
-personio.tools
-personiowhistleblowing.com
 perwoll.1.azurestaticapps.net
 perwoll.123website.lu
 perwoll.12hp.at
@@ -29617,6 +29598,7 @@ perwoll.artifen.site
 perwoll.arvanedge.ir
 perwoll.asia
 perwoll.assessments.cx
+perwoll.atl.jelastic.vps-host.net
 perwoll.atoms.world
 perwoll.au.ngrok.io
 perwoll.auth.lovable.app
@@ -30266,7 +30248,6 @@ perwoll.neolo.app
 perwoll.net.ph
 perwoll.net.ws
 perwoll.netlify.app
-perwoll.ngo.za
 perwoll.ngrok-free.app
 perwoll.ngrok-free.dev
 perwoll.ngrok.app
@@ -31441,6 +31422,10 @@ plexxi.emrappui-prod.me-south-1.amazonaws.com
 plexxi.emrappui-prod.sa-east-1.amazonaws.com
 plexxi.emrappui-prod.us-east-1.amazonaws.com
 plexxi.emrappui-prod.us-east-2.amazonaws.com
+plexxi.emrappui-prod.us-gov-east-1.amazonaws.com
+plexxi.emrappui-prod.us-gov-west-1.amazonaws.com
+plexxi.emrappui-prod.us-west-1.amazonaws.com
+plexxi.emrappui-prod.us-west-2.amazonaws.com
 plexxi.emrnotebooks-prod.af-south-1.amazonaws.com
 plexxi.emrnotebooks-prod.ap-east-1.amazonaws.com
 plexxi.emrnotebooks-prod.ap-northeast-1.amazonaws.com
@@ -31468,6 +31453,11 @@ plexxi.emrnotebooks-prod.me-central-1.amazonaws.com
 plexxi.emrnotebooks-prod.me-south-1.amazonaws.com
 plexxi.emrnotebooks-prod.sa-east-1.amazonaws.com
 plexxi.emrnotebooks-prod.us-east-1.amazonaws.com
+plexxi.emrnotebooks-prod.us-east-2.amazonaws.com
+plexxi.emrnotebooks-prod.us-gov-east-1.amazonaws.com
+plexxi.emrnotebooks-prod.us-gov-west-1.amazonaws.com
+plexxi.emrnotebooks-prod.us-west-1.amazonaws.com
+plexxi.emrnotebooks-prod.us-west-2.amazonaws.com
 plexxi.emrstudio-prod.af-south-1.amazonaws.com
 plexxi.emrstudio-prod.ap-east-1.amazonaws.com
 plexxi.emrstudio-prod.ap-northeast-1.amazonaws.com
@@ -31496,6 +31486,11 @@ plexxi.emrstudio-prod.me-central-1.amazonaws.com
 plexxi.emrstudio-prod.me-south-1.amazonaws.com
 plexxi.emrstudio-prod.sa-east-1.amazonaws.com
 plexxi.emrstudio-prod.us-east-1.amazonaws.com
+plexxi.emrstudio-prod.us-east-2.amazonaws.com
+plexxi.emrstudio-prod.us-gov-east-1.amazonaws.com
+plexxi.emrstudio-prod.us-gov-west-1.amazonaws.com
+plexxi.emrstudio-prod.us-west-1.amazonaws.com
+plexxi.emrstudio-prod.us-west-2.amazonaws.com
 plexxi.encoreapi.com
 plexxi.encr.app
 plexxi.enscaled.sg
@@ -33385,6 +33380,7 @@ prittworld.mel.cloudlets.com.au
 prittworld.merck
 prittworld.metaaiusercontent.com
 prittworld.meteorapp.com
+prittworld.mil.tm
 prittworld.minisite.ms
 prittworld.mkm.fan
 prittworld.mocha.app
@@ -34243,6 +34239,7 @@ prittworld.wordsmithmcpcontent.com
 prittworld.wpenginepowered.com
 prittworld.ws
 prittworld.www.ck
+prittworld.wwxx.uk
 prittworld.x443.pw
 prittworld.xmit.co
 prittworld.xmit.dev
@@ -34739,7 +34736,6 @@ schwarzkopf.csb.app
 schwarzkopf.ctfcloud.net
 schwarzkopf.ctfd.io
 schwarzkopf.cust.dev.thingdust.io
-schwarzkopf.cust.disrec.thingdust.io
 schwarzkopf.cust.prod.thingdust.io
 schwarzkopf.cust.testing.thingdust.io
 schwarzkopf.cyon.link
@@ -34781,6 +34777,7 @@ schwarzkopf.draftbit.dev
 schwarzkopf.draftbit.page
 schwarzkopf.drr.ac
 schwarzkopf.duckdns.org
+schwarzkopf.dyn.ddnss.de
 schwarzkopf.dyndns-ip.com
 schwarzkopf.dyndns1.de
 schwarzkopf.dynserv.org
@@ -35218,6 +35215,7 @@ schwarzkopf.mydbserver.com
 schwarzkopf.mydobiss.com
 schwarzkopf.mydoo.page
 schwarzkopf.myforum.community
+schwarzkopf.myhome-server.de
 schwarzkopf.myiphost.com
 schwarzkopf.myoxypages.com
 schwarzkopf.mypi.co
@@ -36366,6 +36364,7 @@ schwarzkopfpalette.docsflowy.site
 schwarzkopfpalette.draftbit.dev
 schwarzkopfpalette.draftbit.page
 schwarzkopfpalette.drr.ac
+schwarzkopfpalette.dyn.ddnss.de
 schwarzkopfpalette.dyndns1.de
 schwarzkopfpalette.dynserv.org
 schwarzkopfpalette.e.id
@@ -36755,6 +36754,7 @@ schwarzkopfpalette.mel.cloudlets.com.au
 schwarzkopfpalette.merck
 schwarzkopfpalette.metaaiusercontent.com
 schwarzkopfpalette.meteorapp.com
+schwarzkopfpalette.mil.tm
 schwarzkopfpalette.minisite.ms
 schwarzkopfpalette.mkm.fan
 schwarzkopfpalette.mocha.app
@@ -36775,6 +36775,7 @@ schwarzkopfpalette.mydbserver.com
 schwarzkopfpalette.mydobiss.com
 schwarzkopfpalette.mydoo.page
 schwarzkopfpalette.myforum.community
+schwarzkopfpalette.myhome-server.de
 schwarzkopfpalette.myiphost.com
 schwarzkopfpalette.myoxypages.com
 schwarzkopfpalette.mypi.co
@@ -37975,6 +37976,7 @@ silan.draftbit.dev
 silan.draftbit.page
 silan.drr.ac
 silan.duckdns.org
+silan.dyn.ddnss.de
 silan.dyndns.org
 silan.dyndns1.de
 silan.dynserv.org
@@ -38380,7 +38382,6 @@ silan.mel.cloudlets.com.au
 silan.merck
 silan.metaaiusercontent.com
 silan.meteorapp.com
-silan.mil.tm
 silan.minisite.ms
 silan.mkm.fan
 silan.mocha.app
@@ -38402,6 +38403,7 @@ silan.mydobiss.com
 silan.mydoo.page
 silan.myforum.community
 silan.myftp.org
+silan.myhome-server.de
 silan.myiphost.com
 silan.myoxypages.com
 silan.mypi.co
@@ -39555,6 +39557,7 @@ simplivity.draftbit.dev
 simplivity.draftbit.page
 simplivity.drr.ac
 simplivity.duckdns.org
+simplivity.dyn.ddnss.de
 simplivity.dyndns1.de
 simplivity.dynserv.org
 simplivity.e.id
@@ -39975,6 +39978,7 @@ simplivity.mydbserver.com
 simplivity.mydobiss.com
 simplivity.mydoo.page
 simplivity.myforum.community
+simplivity.myhome-server.de
 simplivity.myiphost.com
 simplivity.myoxypages.com
 simplivity.mypi.co
@@ -41185,6 +41189,7 @@ somat.draftbit.dev
 somat.draftbit.page
 somat.drr.ac
 somat.duckdns.org
+somat.dyn.ddnss.de
 somat.dyndns1.de
 somat.dynserv.org
 somat.e.id
@@ -41587,7 +41592,6 @@ somat.mel.cloudlets.com.au
 somat.merck
 somat.metaaiusercontent.com
 somat.meteorapp.com
-somat.mil.tm
 somat.minisite.ms
 somat.mkm.fan
 somat.mocha.app
@@ -41609,6 +41613,7 @@ somat.mydbserver.com
 somat.mydobiss.com
 somat.mydoo.page
 somat.myforum.community
+somat.myhome-server.de
 somat.myiphost.com
 somat.myoxypages.com
 somat.mypi.co
@@ -44070,6 +44075,7 @@ stmntgrooming.wordsmithmcpcontent.com
 stmntgrooming.wpenginepowered.com
 stmntgrooming.ws
 stmntgrooming.www.ck
+stmntgrooming.wwxx.uk
 stmntgrooming.x443.pw
 stmntgrooming.xmit.co
 stmntgrooming.xmit.dev
@@ -44329,6 +44335,7 @@ stopaq.cust.disrec.thingdust.io
 stopaq.cust.prod.thingdust.io
 stopaq.cust.testing.thingdust.io
 stopaq.cyon.link
+stopaq.cz
 stopaq.daemon.panel.gg
 stopaq.ddns-ip.net
 stopaq.de
@@ -44756,7 +44763,6 @@ stopaq.mel.cloudlets.com.au
 stopaq.merck
 stopaq.metaaiusercontent.com
 stopaq.meteorapp.com
-stopaq.mil.tm
 stopaq.minisite.ms
 stopaq.mkm.fan
 stopaq.mocha.app
@@ -45612,6 +45618,7 @@ stopaq.wordsmithmcpcontent.com
 stopaq.wpenginepowered.com
 stopaq.ws
 stopaq.www.ck
+stopaq.wwxx.uk
 stopaq.x443.pw
 stopaq.xmit.co
 stopaq.xmit.dev
@@ -47962,6 +47969,7 @@ taft.mel.cloudlets.com.au
 taft.merck
 taft.metaaiusercontent.com
 taft.meteorapp.com
+taft.mil.tm
 taft.minisite.ms
 taft.mkm.fan
 taft.mocha.app
@@ -48842,6 +48850,7 @@ taft.work
 taft.wpenginepowered.com
 taft.ws
 taft.www.ck
+taft.wwxx.uk
 taft.x443.pw
 taft.xmit.co
 taft.xmit.dev
@@ -49672,6 +49681,7 @@ tangit.omg.lol
 tangit.omgs.page
 tangit.omniwe.site
 tangit.on-fleek.app
+tangit.on-web.fr
 tangit.on.expo.app
 tangit.on.spaceapp.dev
 tangit.on.staging.expo.app
@@ -49869,25 +49879,12 @@ tangit.s3-accesspoint.us-west-2.amazonaws.com
 tangit.s3-ap-east-1.amazonaws.com
 tangit.s3-ap-northeast-1.amazonaws.com
 tangit.s3-ap-northeast-2.amazonaws.com
-tangit.s3-ap-northeast-3.amazonaws.com
-tangit.s3-ap-south-1.amazonaws.com
-tangit.s3-ap-southeast-1.amazonaws.com
-tangit.s3-ap-southeast-2.amazonaws.com
-tangit.s3-ca-central-1.amazonaws.com
 tangit.s3-deprecated.ap-southeast-5.amazonaws.com
 tangit.s3-deprecated.cn-north-1.amazonaws.com.cn
 tangit.s3-deprecated.eu-west-1.amazonaws.com
 tangit.s3-deprecated.us-east-1.amazonaws.com
 tangit.s3-deprecated.us-east-2.amazonaws.com
 tangit.s3-deprecated.us-west-2.amazonaws.com
-tangit.s3-eu-central-1.amazonaws.com
-tangit.s3-eu-north-1.amazonaws.com
-tangit.s3-eu-west-1.amazonaws.com
-tangit.s3-eu-west-2.amazonaws.com
-tangit.s3-eu-west-3.amazonaws.com
-tangit.s3-external-1.amazonaws.com
-tangit.s3-fips-us-gov-east-1.amazonaws.com
-tangit.s3-fips-us-gov-west-1.amazonaws.com
 tangit.s3-fips.ca-central-1.amazonaws.com
 tangit.s3-fips.ca-west-1.amazonaws.com
 tangit.s3-fips.dualstack.ca-central-1.amazonaws.com
@@ -49904,7 +49901,6 @@ tangit.s3-fips.us-gov-east-1.amazonaws.com
 tangit.s3-fips.us-gov-west-1.amazonaws.com
 tangit.s3-fips.us-west-1.amazonaws.com
 tangit.s3-fips.us-west-2.amazonaws.com
-tangit.s3-me-south-1.amazonaws.com
 tangit.s3-object-lambda.af-south-1.amazonaws.com
 tangit.s3-object-lambda.ap-east-1.amazonaws.com
 tangit.s3-object-lambda.ap-northeast-1.amazonaws.com
@@ -49939,19 +49935,7 @@ tangit.s3-object-lambda.us-gov-east-1.amazonaws.com
 tangit.s3-object-lambda.us-gov-west-1.amazonaws.com
 tangit.s3-object-lambda.us-west-1.amazonaws.com
 tangit.s3-object-lambda.us-west-2.amazonaws.com
-tangit.s3-sa-east-1.amazonaws.com
-tangit.s3-us-east-2.amazonaws.com
-tangit.s3-us-gov-east-1.amazonaws.com
-tangit.s3-us-gov-west-1.amazonaws.com
-tangit.s3-us-west-1.amazonaws.com
-tangit.s3-us-west-2.amazonaws.com
-tangit.s3-website-ap-northeast-1.amazonaws.com
-tangit.s3-website-ap-southeast-1.amazonaws.com
-tangit.s3-website-ap-southeast-2.amazonaws.com
-tangit.s3-website-eu-west-1.amazonaws.com
 tangit.s3-website-jp.object.ncpstorage.com
-tangit.s3-website-sa-east-1.amazonaws.com
-tangit.s3-website-us-east-1.amazonaws.com
 tangit.s3-website-us-gov-west-1.amazonaws.com
 tangit.s3-website-us-west-1.amazonaws.com
 tangit.s3-website-us-west-2.amazonaws.com
@@ -50397,7 +50381,6 @@ tangit.wordsmithmcpcontent.com
 tangit.wpenginepowered.com
 tangit.ws
 tangit.www.ck
-tangit.wwxx.uk
 tangit.x443.pw
 tangit.xmit.co
 tangit.xmit.dev
@@ -51855,9 +51838,6 @@ technomelt.vfs.cloud9.il-central-1.amazonaws.com
 technomelt.vfs.cloud9.me-south-1.amazonaws.com
 technomelt.vfs.cloud9.sa-east-1.amazonaws.com
 technomelt.vfs.cloud9.us-east-1.amazonaws.com
-technomelt.vfs.cloud9.us-east-2.amazonaws.com
-technomelt.vfs.cloud9.us-west-1.amazonaws.com
-technomelt.vfs.cloud9.us-west-2.amazonaws.com
 technomelt.vg
 technomelt.vibehost.space
 technomelt.vibekit.page
@@ -51911,9 +51891,6 @@ technomelt.webview-assets.aws-cloud9.il-central-1.amazonaws.com
 technomelt.webview-assets.aws-cloud9.me-south-1.amazonaws.com
 technomelt.webview-assets.aws-cloud9.sa-east-1.amazonaws.com
 technomelt.webview-assets.aws-cloud9.us-east-1.amazonaws.com
-technomelt.webview-assets.aws-cloud9.us-east-2.amazonaws.com
-technomelt.webview-assets.aws-cloud9.us-west-1.amazonaws.com
-technomelt.webview-assets.aws-cloud9.us-west-2.amazonaws.com
 technomelt.webview-assets.cloud9.af-south-1.amazonaws.com
 technomelt.webview-assets.cloud9.ap-east-1.amazonaws.com
 technomelt.webview-assets.cloud9.ap-northeast-1.amazonaws.com
@@ -51931,10 +51908,6 @@ technomelt.webview-assets.cloud9.eu-west-2.amazonaws.com
 technomelt.webview-assets.cloud9.eu-west-3.amazonaws.com
 technomelt.webview-assets.cloud9.me-south-1.amazonaws.com
 technomelt.webview-assets.cloud9.sa-east-1.amazonaws.com
-technomelt.webview-assets.cloud9.us-east-1.amazonaws.com
-technomelt.webview-assets.cloud9.us-east-2.amazonaws.com
-technomelt.webview-assets.cloud9.us-west-1.amazonaws.com
-technomelt.webview-assets.cloud9.us-west-2.amazonaws.com
 technomelt.weeklylottery.org.uk
 technomelt.west1-us.cloudjiffy.net
 technomelt.westeurope.azurestaticapps.net
@@ -51953,6 +51926,7 @@ technomelt.wordsmithmcpcontent.com
 technomelt.wpenginepowered.com
 technomelt.ws
 technomelt.www.ck
+technomelt.wwxx.uk
 technomelt.x443.pw
 technomelt.xmit.co
 technomelt.xmit.dev
@@ -52158,7 +52132,6 @@ teroson.claude.app
 teroson.claudeusercontent.com
 teroson.cleverapps.io
 teroson.cloud-ip.biz
-teroson.cloud-ip.cc
 teroson.cloud.mistral.run
 teroson.cloud.modelence.app
 teroson.cloud.run
@@ -53547,6 +53520,7 @@ teroson.wordsmithmcpcontent.com
 teroson.wpenginepowered.com
 teroson.ws
 teroson.www.ck
+teroson.wwxx.uk
 teroson.x443.pw
 teroson.xmit.co
 teroson.xmit.dev
@@ -53941,9 +53915,7 @@ uzleuven.caffeine.xyz
 uzleuven.cafjs.com
 uzleuven.calculators.cx
 uzleuven.campaign.gov.uk
-uzleuven.canva-apps.cn
 uzleuven.canva-apps.com
-uzleuven.canva-code.cn
 uzleuven.canva-hosted-embed.com
 uzleuven.canva.link
 uzleuven.canva.run
@@ -54593,6 +54565,7 @@ uzleuven.omg.lol
 uzleuven.omgs.page
 uzleuven.omniwe.site
 uzleuven.on-fleek.app
+uzleuven.on-web.fr
 uzleuven.on.expo.app
 uzleuven.on.spaceapp.dev
 uzleuven.on.staging.expo.app
@@ -55735,7 +55708,6 @@ www.amazon.bmoattachments.org
 www.amazon.bo
 www.amazon.boats
 www.amazon.bolt.host
-www.amazon.bona.jp
 www.amazon.bonto.page
 www.amazon.book.online
 www.amazon.boomla.net
@@ -57722,6 +57694,7 @@ www.amazon.uz.ua
 www.amazon.v0.build
 www.amazon.vacations
 www.amazon.val.run
+www.amazon.vc
 www.amazon.vegas
 www.amazon.ventures
 www.amazon.vercel.app
