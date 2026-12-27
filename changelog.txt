@@ -147251,3 +147251,20 @@ Removed (1629):
 - www.amazon.gs.svalbard.no
 - www.amazon.mil.tm
 
+=== 2026-12-27T10:21:00.220776+00:00 ===
+Added (9):
++ cbre.aem.live
++ cbre.agental.site
++ cbre.hlx.live
++ ceresit.emrnotebooks-prod.eu-central-1.amazonaws.com
++ ceresit.emrstudio-prod.eu-central-1.amazonaws.com
++ plexxi.on-web.fr
++ silan.agental.site
++ tomorrowland.com
++ weareone.world
+Removed (4):
+- amazon.fund
+- bonderite.nom.za
+- indola.emrnotebooks-prod.us-west-1.amazonaws.com
+- nimblestorage.consent-portal.bedrock-agentcore.eu-west-3.amazonaws.com
+
