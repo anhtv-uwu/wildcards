@@ -226,6 +226,7 @@ amazon.appwrite.network
 amazon.archi
 amazon.army
 amazon.art
+amazon.art.br
 amazon.art.ec
 amazon.art.pl
 amazon.artifen.site
@@ -1078,6 +1079,8 @@ amazon.hostney.app
 amazon.hostney.cloud
 amazon.hot
 amazon.hotelwithflight.com
+amazon.house
+amazon.how
 amazon.hr
 amazon.hra.health
 amazon.ht
@@ -1092,15 +1095,23 @@ amazon.id.au
 amazon.id.lv
 amazon.ie
 amazon.im
+amazon.immo
+amazon.immobilien
 amazon.in
 amazon.in.futurecms.at
 amazon.in.ngrok.io
 amazon.in.th
 amazon.in.ua
+amazon.industries
 amazon.info
 amazon.infusion-ai.cloud
+amazon.ink
+amazon.institute
+amazon.insure
 amazon.int.la
+amazon.international
 amazon.intouch.email
+amazon.investments
 amazon.io
 amazon.io.noc.ruhr-uni-bochum.de
 amazon.iopsys.se
@@ -1114,7 +1125,6 @@ amazon.iptime.org
 amazon.ipv64.de
 amazon.ipv64.net
 amazon.iq
-amazon.ir
 amazon.iran.liara.run
 amazon.irish
 amazon.is
@@ -2421,7 +2431,6 @@ amazon.vip
 amazon.vip.jelastic.cloud
 amazon.vision
 amazon.visordeploy.com
-amazon.vistablog.ir
 amazon.vivenushop.com
 amazon.vivenushop.dev
 amazon.vlaanderen
@@ -2647,6 +2656,7 @@ aqora.naiad.analytics-gateway.eu-central-1.amazonaws.com
 aqora.naiad.analytics-gateway.eu-west-1.amazonaws.com
 aqora.naiad.analytics-gateway.us-east-1.amazonaws.com
 aqora.naiad.analytics-gateway.us-east-2.amazonaws.com
+aqora.naiad.analytics-gateway.us-west-2.amazonaws.com
 aqora.naiad.ap-southeast-2.convex.cloud
 aqora.naiad.ap-southeast-2.convex.site
 aqora.naiad.ap.ngrok.io
@@ -3996,6 +4006,7 @@ aqora.naiad.typedream.app
 aqora.naiad.uk.app
 aqora.naiad.uk.oxa.cloud
 aqora.naiad.uk.primetel.cloud
+aqora.naiad.uk.reclaim.cloud
 aqora.naiad.umso.co
 aqora.naiad.unicloud.pl
 aqora.naiad.up.railway.app
@@ -4052,7 +4063,6 @@ aqora.naiad.vibekit.page
 aqora.naiad.view.fast
 aqora.naiad.vip.jelastic.cloud
 aqora.naiad.visordeploy.com
-aqora.naiad.vistablog.ir
 aqora.naiad.vivenushop.com
 aqora.naiad.vivenushop.dev
 aqora.naiad.voati.host
@@ -4854,7 +4864,6 @@ askteamclean.merck
 askteamclean.metaaiusercontent.com
 askteamclean.meteorapp.com
 askteamclean.meticulous-preview.app
-askteamclean.mil.tm
 askteamclean.minisite.ms
 askteamclean.mkm.fan
 askteamclean.mocha.app
@@ -5626,7 +5635,6 @@ askteamclean.vibekit.page
 askteamclean.view.fast
 askteamclean.vip.jelastic.cloud
 askteamclean.visordeploy.com
-askteamclean.vistablog.ir
 askteamclean.vivenushop.com
 askteamclean.vivenushop.dev
 askteamclean.voati.host
@@ -7239,7 +7247,6 @@ authenticbeautyconcept.vibekit.page
 authenticbeautyconcept.view.fast
 authenticbeautyconcept.vip.jelastic.cloud
 authenticbeautyconcept.visordeploy.com
-authenticbeautyconcept.vistablog.ir
 authenticbeautyconcept.vivenushop.com
 authenticbeautyconcept.vivenushop.dev
 authenticbeautyconcept.voati.host
@@ -8134,6 +8141,7 @@ bonderite.merck
 bonderite.metaaiusercontent.com
 bonderite.meteorapp.com
 bonderite.meticulous-preview.app
+bonderite.mil.tm
 bonderite.minisite.ms
 bonderite.mkm.fan
 bonderite.mocha.app
@@ -8917,7 +8925,6 @@ bonderite.vibekit.page
 bonderite.view.fast
 bonderite.vip.jelastic.cloud
 bonderite.visordeploy.com
-bonderite.vistablog.ir
 bonderite.vivenushop.com
 bonderite.vivenushop.dev
 bonderite.voati.host
@@ -9279,6 +9286,7 @@ busch-jaeger.codepen.dev
 busch-jaeger.codespot.com
 busch-jaeger.codigate.app
 busch-jaeger.com
+busch-jaeger.com.br
 busch-jaeger.com.mt
 busch-jaeger.com.ph
 busch-jaeger.com.ws
@@ -9696,13 +9704,6 @@ busch-jaeger.krs.object.gov-ncloudstorage.com
 busch-jaeger.krs.object.private.gov-ncloudstorage.com
 busch-jaeger.kunden.ortsinfo.at
 busch-jaeger.ladesk.com
-busch-jaeger.lambda-url.af-south-1.on.aws
-busch-jaeger.lambda-url.ap-east-1.on.aws
-busch-jaeger.lambda-url.ap-northeast-1.on.aws
-busch-jaeger.lambda-url.ap-northeast-2.on.aws
-busch-jaeger.lambda-url.ap-northeast-3.on.aws
-busch-jaeger.lambda-url.ap-south-1.on.aws
-busch-jaeger.lambda-url.ap-southeast-1.on.aws
 busch-jaeger.lambda-url.ap-southeast-2.on.aws
 busch-jaeger.lambda-url.ap-southeast-3.on.aws
 busch-jaeger.lambda-url.ca-central-1.on.aws
@@ -9771,6 +9772,7 @@ busch-jaeger.merck
 busch-jaeger.metaaiusercontent.com
 busch-jaeger.meteorapp.com
 busch-jaeger.meticulous-preview.app
+busch-jaeger.mil.tm
 busch-jaeger.minisite.ms
 busch-jaeger.mkm.fan
 busch-jaeger.mocha.app
@@ -10555,7 +10557,6 @@ busch-jaeger.vibekit.page
 busch-jaeger.view.fast
 busch-jaeger.vip.jelastic.cloud
 busch-jaeger.visordeploy.com
-busch-jaeger.vistablog.ir
 busch-jaeger.vivenushop.com
 busch-jaeger.vivenushop.dev
 busch-jaeger.voati.host
@@ -10814,7 +10815,6 @@ cbre.azurestaticapps.net
 cbre.azurewebsites.net
 cbre.b.ssl.fastly.net
 cbre.ba
-cbre.balena-devices.com
 cbre.barsy.bg
 cbre.barsy.menu
 cbre.barsy.net
@@ -11048,7 +11048,6 @@ cbre.e2b.app
 cbre.earth
 cbre.eastasia.azurestaticapps.net
 cbre.eastus2.azurestaticapps.net
-cbre.ecommerce-shop.pl
 cbre.edgecompute.app
 cbre.editor-canvas-dev.weweb.app
 cbre.editor-canvas.weweb.app
@@ -11211,7 +11210,6 @@ cbre.foundable.app
 cbre.fr
 cbre.fr-1.paas.massivegrid.net
 cbre.fra1-de.cloudjiffy.net
-cbre.frame.awenusercontent.com
 cbre.frame.claudeusercontent.com
 cbre.framer.ai
 cbre.framer.app
@@ -11221,6 +11219,7 @@ cbre.framer.website
 cbre.framer.wiki
 cbre.framercanvas.com
 cbre.framersandbox.com
+cbre.free
 cbre.freeddns.us
 cbre.freetls.fastly.net
 cbre.freshasite.com
@@ -12282,7 +12281,6 @@ cbre.vibekit.page
 cbre.view.fast
 cbre.vip.jelastic.cloud
 cbre.visordeploy.com
-cbre.vistablog.ir
 cbre.vivenushop.com
 cbre.vivenushop.dev
 cbre.vn
@@ -13132,7 +13130,6 @@ ceresit.merck
 ceresit.metaaiusercontent.com
 ceresit.meteorapp.com
 ceresit.meticulous-preview.app
-ceresit.mil.tm
 ceresit.minisite.ms
 ceresit.mk
 ceresit.mkm.fan
@@ -13924,7 +13921,6 @@ ceresit.vibekit.page
 ceresit.view.fast
 ceresit.vip.jelastic.cloud
 ceresit.visordeploy.com
-ceresit.vistablog.ir
 ceresit.vivenushop.com
 ceresit.vivenushop.dev
 ceresit.voati.host
@@ -14285,7 +14281,6 @@ cpqcorp.carrd.co
 cpqcorp.cdn.amba.host
 cpqcorp.cdn.bubble.io
 cpqcorp.cdn.prod.atlassian-dev.net
-cpqcorp.ceero.site
 cpqcorp.centralus.azurestaticapps.net
 cpqcorp.ch.trendhosting.cloud
 cpqcorp.chatgpt.site
@@ -14466,7 +14461,6 @@ cpqcorp.emrnotebooks-prod.ap-southeast-2.amazonaws.com
 cpqcorp.emrnotebooks-prod.ap-southeast-3.amazonaws.com
 cpqcorp.emrnotebooks-prod.ap-southeast-4.amazonaws.com
 cpqcorp.emrnotebooks-prod.ca-central-1.amazonaws.com
-cpqcorp.emrnotebooks-prod.cn-north-1.amazonaws.com.cn
 cpqcorp.emrnotebooks-prod.cn-northwest-1.amazonaws.com.cn
 cpqcorp.emrnotebooks-prod.eu-central-1.amazonaws.com
 cpqcorp.emrnotebooks-prod.eu-central-2.amazonaws.com
@@ -14685,6 +14679,7 @@ cpqcorp.j.scaleforce.com.cy
 cpqcorp.j.scaleforce.net
 cpqcorp.jc.neen.it
 cpqcorp.jcloud-ver-jpc.ik-server.com
+cpqcorp.jcloud.ik-server.com
 cpqcorp.jcloud.kz
 cpqcorp.jed.wafaicloud.com
 cpqcorp.jelastic.dogado.eu
@@ -15577,7 +15572,6 @@ cpqcorp.vibekit.page
 cpqcorp.view.fast
 cpqcorp.vip.jelastic.cloud
 cpqcorp.visordeploy.com
-cpqcorp.vistablog.ir
 cpqcorp.vivenushop.com
 cpqcorp.vivenushop.dev
 cpqcorp.voati.host
@@ -15719,7 +15713,6 @@ danalockservices.com
 dancecentral.com
 dancenter.dk
 das.eu
-dash.ai
 dashlane.com
 database.dev
 datto.com
@@ -15780,7 +15773,6 @@ district.in
 divvy.co
 dixan.it
 dns.eu
-docsend.com
 docswallet.com
 doctolib.com
 doctolib.de
@@ -15801,10 +15793,6 @@ drinkbrisk.com
 drinkevolve.com
 drogas.lt
 drogas.lv
-dropbox.com
-dropboxer.net
-dropboxforum.com
-dropboxpartners.com
 dropmix.com
 dropxl.com
 drs.ca
@@ -16098,10 +16086,7 @@ happening.dev
 harmonixmusic.com
 harmonyremote.com
 healthwarrior.com
-hellofax.com
 hellorory.com
-hellosign.com
-helloworks.com
 henkel-ac.jp
 henkel-adhesives.cn
 henkel-adhesives.com
@@ -16136,7 +16121,6 @@ hilton.com.cn
 hilton.io
 hiltonbusinessonline.com
 hiltonlocalbiz.com
-hln.be
 hmh-direct.com
 hmhdr.com
 hmhdr.net
@@ -16845,6 +16829,7 @@ hpecore.merck
 hpecore.metaaiusercontent.com
 hpecore.meteorapp.com
 hpecore.meticulous-preview.app
+hpecore.mil.tm
 hpecore.minisite.ms
 hpecore.mkm.fan
 hpecore.mocha.app
@@ -17615,7 +17600,6 @@ hpecore.vibekit.page
 hpecore.view.fast
 hpecore.vip.jelastic.cloud
 hpecore.visordeploy.com
-hpecore.vistablog.ir
 hpecore.vivenushop.com
 hpecore.vivenushop.dev
 hpecore.voati.host
@@ -18228,7 +18212,6 @@ hpqcorp.here.now
 hpqcorp.herokuapp.com
 hpqcorp.heteml.net
 hpqcorp.heyflow.page
-hpqcorp.heyflow.site
 hpqcorp.hf.space
 hpqcorp.hicam.net
 hpqcorp.hlx.live
@@ -19169,7 +19152,6 @@ hpqcorp.vibekit.page
 hpqcorp.view.fast
 hpqcorp.vip.jelastic.cloud
 hpqcorp.visordeploy.com
-hpqcorp.vistablog.ir
 hpqcorp.vivenushop.com
 hpqcorp.vivenushop.dev
 hpqcorp.voati.host
@@ -19273,7 +19255,6 @@ hpqcorp.zite.so
 hpqcorp.ztna-dingtalk.com
 hpqcorp.zzo.kr
 humio.com
-humo.be
 huntingtonhealth.net
 huntingtonhealtheconnect.com
 huntingtonhealtheconnect.net
@@ -20026,7 +20007,6 @@ indola.merck
 indola.metaaiusercontent.com
 indola.meteorapp.com
 indola.meticulous-preview.app
-indola.mil.tm
 indola.minisite.ms
 indola.mkm.fan
 indola.mocha.app
@@ -20558,7 +20538,6 @@ indola.s3.dualstack.ap-southeast-5.amazonaws.com
 indola.s3.dualstack.ca-central-1.amazonaws.com
 indola.s3.dualstack.ca-west-1.amazonaws.com
 indola.s3.dualstack.cn-north-1.amazonaws.com.cn
-indola.s3.dualstack.cn-northwest-1.amazonaws.com.cn
 indola.s3.dualstack.eu-central-1.amazonaws.com
 indola.s3.dualstack.eu-central-2.amazonaws.com
 indola.s3.dualstack.eu-north-1.amazonaws.com
@@ -20810,7 +20789,6 @@ indola.vibekit.page
 indola.view.fast
 indola.vip.jelastic.cloud
 indola.visordeploy.com
-indola.vistablog.ir
 indola.vivenushop.com
 indola.vivenushop.dev
 indola.voati.host
@@ -21727,7 +21705,6 @@ mercadolibreexperience.com.emrnotebooks-prod.ap-southeast-2.amazonaws.com
 mercadolibreexperience.com.emrnotebooks-prod.ap-southeast-3.amazonaws.com
 mercadolibreexperience.com.emrnotebooks-prod.ap-southeast-4.amazonaws.com
 mercadolibreexperience.com.emrnotebooks-prod.ca-central-1.amazonaws.com
-mercadolibreexperience.com.emrnotebooks-prod.cn-north-1.amazonaws.com.cn
 mercadolibreexperience.com.emrnotebooks-prod.cn-northwest-1.amazonaws.com.cn
 mercadolibreexperience.com.emrnotebooks-prod.eu-central-1.amazonaws.com
 mercadolibreexperience.com.emrnotebooks-prod.eu-central-2.amazonaws.com
@@ -22089,7 +22066,6 @@ mercadolibreexperience.com.merck
 mercadolibreexperience.com.metaaiusercontent.com
 mercadolibreexperience.com.meteorapp.com
 mercadolibreexperience.com.meticulous-preview.app
-mercadolibreexperience.com.mil.tm
 mercadolibreexperience.com.minisite.ms
 mercadolibreexperience.com.mkm.fan
 mercadolibreexperience.com.mocha.app
@@ -22143,6 +22119,7 @@ mercadolibreexperience.com.mytabit.com
 mercadolibreexperience.com.mythex.app
 mercadolibreexperience.com.mywire.org
 mercadolibreexperience.com.myxclade.com
+mercadolibreexperience.com.name.tr
 mercadolibreexperience.com.nanou.page
 mercadolibreexperience.com.ne.kr
 mercadolibreexperience.com.needle.run
@@ -22402,6 +22379,7 @@ mercadolibreexperience.com.s3-accesspoint.ap-southeast-5.amazonaws.com
 mercadolibreexperience.com.s3-accesspoint.ca-central-1.amazonaws.com
 mercadolibreexperience.com.s3-accesspoint.ca-west-1.amazonaws.com
 mercadolibreexperience.com.s3-accesspoint.cn-north-1.amazonaws.com.cn
+mercadolibreexperience.com.s3-accesspoint.cn-northwest-1.amazonaws.com.cn
 mercadolibreexperience.com.s3-accesspoint.dualstack.af-south-1.amazonaws.com
 mercadolibreexperience.com.s3-accesspoint.dualstack.ap-east-1.amazonaws.com
 mercadolibreexperience.com.s3-accesspoint.dualstack.ap-northeast-1.amazonaws.com
@@ -22786,7 +22764,6 @@ mercadolibreexperience.com.studio.ap-southeast-2.sagemaker.aws
 mercadolibreexperience.com.studio.ap-southeast-3.sagemaker.aws
 mercadolibreexperience.com.studio.ca-central-1.sagemaker.aws
 mercadolibreexperience.com.studio.cn-north-1.sagemaker.com.cn
-mercadolibreexperience.com.studio.cn-northwest-1.sagemaker.com.cn
 mercadolibreexperience.com.studio.eu-central-1.sagemaker.aws
 mercadolibreexperience.com.studio.eu-central-2.sagemaker.aws
 mercadolibreexperience.com.studio.eu-north-1.sagemaker.aws
@@ -22911,7 +22888,6 @@ mercadolibreexperience.com.vibekit.page
 mercadolibreexperience.com.view.fast
 mercadolibreexperience.com.vip.jelastic.cloud
 mercadolibreexperience.com.visordeploy.com
-mercadolibreexperience.com.vistablog.ir
 mercadolibreexperience.com.vivenushop.com
 mercadolibreexperience.com.vivenushop.dev
 mercadolibreexperience.com.vlaanderen
@@ -23853,6 +23829,7 @@ natturalabs.merck
 natturalabs.metaaiusercontent.com
 natturalabs.meteorapp.com
 natturalabs.meticulous-preview.app
+natturalabs.mil.tm
 natturalabs.minisite.ms
 natturalabs.mkm.fan
 natturalabs.mocha.app
@@ -24624,7 +24601,6 @@ natturalabs.vibekit.page
 natturalabs.view.fast
 natturalabs.vip.jelastic.cloud
 natturalabs.visordeploy.com
-natturalabs.vistablog.ir
 natturalabs.vivenushop.com
 natturalabs.vivenushop.dev
 natturalabs.voati.host
@@ -25444,7 +25420,6 @@ nimblestorage.merck
 nimblestorage.metaaiusercontent.com
 nimblestorage.meteorapp.com
 nimblestorage.meticulous-preview.app
-nimblestorage.mil.tm
 nimblestorage.minisite.ms
 nimblestorage.mkm.fan
 nimblestorage.mocha.app
@@ -26219,7 +26194,6 @@ nimblestorage.vibekit.page
 nimblestorage.view.fast
 nimblestorage.vip.jelastic.cloud
 nimblestorage.visordeploy.com
-nimblestorage.vistablog.ir
 nimblestorage.vivenushop.com
 nimblestorage.vivenushop.dev
 nimblestorage.voati.host
@@ -27173,6 +27147,7 @@ pattex.merck
 pattex.metaaiusercontent.com
 pattex.meteorapp.com
 pattex.meticulous-preview.app
+pattex.mil.tm
 pattex.minisite.ms
 pattex.mkm.fan
 pattex.mocha.app
@@ -27830,15 +27805,20 @@ pattex.streamlit.app
 pattex.streamlitapp.com
 pattex.strw.app
 pattex.studio-fips.us-gov-east-1.sagemaker.aws
-pattex.studio-fips.us-gov-west-1.sagemaker.aws
 pattex.studio.af-south-1.sagemaker.aws
 pattex.studio.ap-east-1.sagemaker.aws
 pattex.studio.ap-northeast-1.sagemaker.aws
 pattex.studio.ap-northeast-2.sagemaker.aws
 pattex.studio.ap-northeast-3.sagemaker.aws
 pattex.studio.ap-south-1.sagemaker.aws
+pattex.studio.ap-southeast-1.sagemaker.aws
+pattex.studio.ap-southeast-2.sagemaker.aws
+pattex.studio.ap-southeast-3.sagemaker.aws
+pattex.studio.ca-central-1.sagemaker.aws
 pattex.studio.cn-north-1.sagemaker.com.cn
 pattex.studio.cn-northwest-1.sagemaker.com.cn
+pattex.studio.eu-central-1.sagemaker.aws
+pattex.studio.eu-central-2.sagemaker.aws
 pattex.studio.eu-north-1.sagemaker.aws
 pattex.studio.eu-south-1.sagemaker.aws
 pattex.studio.eu-south-2.sagemaker.aws
@@ -27852,7 +27832,6 @@ pattex.studio.sa-east-1.sagemaker.aws
 pattex.studio.us-east-1.sagemaker.aws
 pattex.studio.us-east-2.sagemaker.aws
 pattex.studio.us-gov-east-1.sagemaker.aws
-pattex.studio.us-gov-west-1.sagemaker.aws
 pattex.studio.us-west-1.sagemaker.aws
 pattex.studio.us-west-2.sagemaker.aws
 pattex.subscribepage.io
@@ -27953,7 +27932,6 @@ pattex.vibekit.page
 pattex.view.fast
 pattex.vip.jelastic.cloud
 pattex.visordeploy.com
-pattex.vistablog.ir
 pattex.vivenushop.com
 pattex.vivenushop.dev
 pattex.voati.host
@@ -29142,6 +29120,10 @@ perwoll.s3-eu-central-1.amazonaws.com
 perwoll.s3-eu-north-1.amazonaws.com
 perwoll.s3-eu-west-1.amazonaws.com
 perwoll.s3-eu-west-2.amazonaws.com
+perwoll.s3-eu-west-3.amazonaws.com
+perwoll.s3-external-1.amazonaws.com
+perwoll.s3-fips-us-gov-east-1.amazonaws.com
+perwoll.s3-fips-us-gov-west-1.amazonaws.com
 perwoll.s3-fips.ca-central-1.amazonaws.com
 perwoll.s3-fips.ca-west-1.amazonaws.com
 perwoll.s3-fips.dualstack.ca-central-1.amazonaws.com
@@ -29158,6 +29140,7 @@ perwoll.s3-fips.us-gov-east-1.amazonaws.com
 perwoll.s3-fips.us-gov-west-1.amazonaws.com
 perwoll.s3-fips.us-west-1.amazonaws.com
 perwoll.s3-fips.us-west-2.amazonaws.com
+perwoll.s3-me-south-1.amazonaws.com
 perwoll.s3-object-lambda.af-south-1.amazonaws.com
 perwoll.s3-object-lambda.ap-east-1.amazonaws.com
 perwoll.s3-object-lambda.ap-northeast-1.amazonaws.com
@@ -29192,6 +29175,15 @@ perwoll.s3-object-lambda.us-gov-east-1.amazonaws.com
 perwoll.s3-object-lambda.us-gov-west-1.amazonaws.com
 perwoll.s3-object-lambda.us-west-1.amazonaws.com
 perwoll.s3-object-lambda.us-west-2.amazonaws.com
+perwoll.s3-sa-east-1.amazonaws.com
+perwoll.s3-us-east-2.amazonaws.com
+perwoll.s3-us-gov-east-1.amazonaws.com
+perwoll.s3-us-gov-west-1.amazonaws.com
+perwoll.s3-us-west-1.amazonaws.com
+perwoll.s3-us-west-2.amazonaws.com
+perwoll.s3-website-ap-northeast-1.amazonaws.com
+perwoll.s3-website-ap-southeast-1.amazonaws.com
+perwoll.s3-website-ap-southeast-2.amazonaws.com
 perwoll.s3-website-eu-west-1.amazonaws.com
 perwoll.s3-website-jp.object.ncpstorage.com
 perwoll.s3-website-sa-east-1.amazonaws.com
@@ -29554,7 +29546,6 @@ perwoll.vibekit.page
 perwoll.view.fast
 perwoll.vip.jelastic.cloud
 perwoll.visordeploy.com
-perwoll.vistablog.ir
 perwoll.vivenushop.com
 perwoll.vivenushop.dev
 perwoll.voati.host
@@ -30033,7 +30024,6 @@ plexxi.emrnotebooks-prod.ap-southeast-3.amazonaws.com
 plexxi.emrnotebooks-prod.ap-southeast-4.amazonaws.com
 plexxi.emrnotebooks-prod.ca-central-1.amazonaws.com
 plexxi.emrnotebooks-prod.cn-north-1.amazonaws.com.cn
-plexxi.emrnotebooks-prod.cn-northwest-1.amazonaws.com.cn
 plexxi.emrnotebooks-prod.eu-central-1.amazonaws.com
 plexxi.emrnotebooks-prod.eu-central-2.amazonaws.com
 plexxi.emrnotebooks-prod.eu-north-1.amazonaws.com
@@ -31146,7 +31136,6 @@ plexxi.vibekit.page
 plexxi.view.fast
 plexxi.vip.jelastic.cloud
 plexxi.visordeploy.com
-plexxi.vistablog.ir
 plexxi.vivenushop.com
 plexxi.vivenushop.dev
 plexxi.voati.host
@@ -31515,6 +31504,7 @@ prittworld.codepen.app
 prittworld.codepen.dev
 prittworld.codespot.com
 prittworld.codigate.app
+prittworld.com
 prittworld.com.br
 prittworld.com.hr
 prittworld.com.mx
@@ -32007,6 +31997,7 @@ prittworld.merck
 prittworld.metaaiusercontent.com
 prittworld.meteorapp.com
 prittworld.meticulous-preview.app
+prittworld.mil.tm
 prittworld.minisite.ms
 prittworld.mkm.fan
 prittworld.mocha.app
@@ -32785,7 +32776,6 @@ prittworld.vibekit.page
 prittworld.view.fast
 prittworld.vip.jelastic.cloud
 prittworld.visordeploy.com
-prittworld.vistablog.ir
 prittworld.vivenushop.com
 prittworld.vivenushop.dev
 prittworld.voati.host
@@ -32946,7 +32936,6 @@ realogy.com
 recko.io
 reckoproduction.com
 reckostaging.com
-reclaim.ai
 recreatex.be
 redecor.com
 redeverdeamarela.com.br
@@ -33170,6 +33159,7 @@ schwarzkopf.artifen.site
 schwarzkopf.arvanedge.ir
 schwarzkopf.assessments.cx
 schwarzkopf.at
+schwarzkopf.atl.jelastic.vps-host.net
 schwarzkopf.atoms.world
 schwarzkopf.au.ngrok.io
 schwarzkopf.auth.lovable.app
@@ -33833,6 +33823,7 @@ schwarzkopf.merck
 schwarzkopf.metaaiusercontent.com
 schwarzkopf.meteorapp.com
 schwarzkopf.meticulous-preview.app
+schwarzkopf.mil.tm
 schwarzkopf.minisite.ms
 schwarzkopf.mkm.fan
 schwarzkopf.mocha.app
@@ -34639,7 +34630,6 @@ schwarzkopf.vibekit.page
 schwarzkopf.view.fast
 schwarzkopf.vip.jelastic.cloud
 schwarzkopf.visordeploy.com
-schwarzkopf.vistablog.ir
 schwarzkopf.vivenushop.com
 schwarzkopf.vivenushop.dev
 schwarzkopf.vn
@@ -34943,10 +34933,8 @@ schwarzkopfpalette.cloudns.us
 schwarzkopfpalette.cloudzyro.app
 schwarzkopfpalette.clusterz.app
 schwarzkopfpalette.cnpy.gdn
-schwarzkopfpalette.co.com
 schwarzkopfpalette.co.de
 schwarzkopfpalette.co.site
-schwarzkopfpalette.codara.cloud
 schwarzkopfpalette.codeberg.page
 schwarzkopfpalette.codepen.app
 schwarzkopfpalette.codepen.dev
@@ -35426,7 +35414,6 @@ schwarzkopfpalette.merck
 schwarzkopfpalette.metaaiusercontent.com
 schwarzkopfpalette.meteorapp.com
 schwarzkopfpalette.meticulous-preview.app
-schwarzkopfpalette.mil.tm
 schwarzkopfpalette.minisite.ms
 schwarzkopfpalette.mkm.fan
 schwarzkopfpalette.mocha.app
@@ -35703,6 +35690,7 @@ schwarzkopfpalette.s3-accesspoint.ap-southeast-5.amazonaws.com
 schwarzkopfpalette.s3-accesspoint.ca-central-1.amazonaws.com
 schwarzkopfpalette.s3-accesspoint.ca-west-1.amazonaws.com
 schwarzkopfpalette.s3-accesspoint.cn-north-1.amazonaws.com.cn
+schwarzkopfpalette.s3-accesspoint.cn-northwest-1.amazonaws.com.cn
 schwarzkopfpalette.s3-accesspoint.dualstack.af-south-1.amazonaws.com
 schwarzkopfpalette.s3-accesspoint.dualstack.ap-east-1.amazonaws.com
 schwarzkopfpalette.s3-accesspoint.dualstack.ap-northeast-1.amazonaws.com
@@ -36196,7 +36184,6 @@ schwarzkopfpalette.vibekit.page
 schwarzkopfpalette.view.fast
 schwarzkopfpalette.vip.jelastic.cloud
 schwarzkopfpalette.visordeploy.com
-schwarzkopfpalette.vistablog.ir
 schwarzkopfpalette.vivenushop.com
 schwarzkopfpalette.vivenushop.dev
 schwarzkopfpalette.voati.host
@@ -36507,8 +36494,10 @@ silan.ca-central-1.convex.site
 silan.ca.reclaim.cloud
 silan.caffeine.site
 silan.caffeine.xyz
+silan.cafjs.com
 silan.calculators.cx
 silan.campaign.gov.uk
+silan.canva-apps.cn
 silan.canva-apps.com
 silan.canva-code.cn
 silan.canva-hosted-embed.com
@@ -36928,7 +36917,6 @@ silan.ipfs.storacha.link
 silan.ipfs.w3s.link
 silan.ipv64.de
 silan.ipv64.net
-silan.ir
 silan.iran.liara.run
 silan.is-a-fullstack.dev
 silan.is-a.dev
@@ -37071,7 +37059,6 @@ silan.merck
 silan.metaaiusercontent.com
 silan.meteorapp.com
 silan.meticulous-preview.app
-silan.mil.tm
 silan.minisite.ms
 silan.mkm.fan
 silan.mocha.app
@@ -37861,7 +37848,6 @@ silan.vibekit.page
 silan.view.fast
 silan.vip.jelastic.cloud
 silan.visordeploy.com
-silan.vistablog.ir
 silan.vivenushop.com
 silan.vivenushop.dev
 silan.voati.host
@@ -38775,6 +38761,7 @@ simplivity.notebook.ap-southeast-3.sagemaker.aws
 simplivity.notebook.ap-southeast-4.sagemaker.aws
 simplivity.notebook.ca-central-1.sagemaker.aws
 simplivity.notebook.ca-west-1.sagemaker.aws
+simplivity.notebook.cn-north-1.sagemaker.com.cn
 simplivity.notebook.cn-northwest-1.sagemaker.com.cn
 simplivity.notebook.eu-central-1.sagemaker.aws
 simplivity.notebook.eu-central-2.sagemaker.aws
@@ -39285,7 +39272,6 @@ simplivity.shipstatic.com
 simplivity.shiptoday.app
 simplivity.shiptoday.build
 simplivity.shop.brendly.ba
-simplivity.shop.brendly.hr
 simplivity.shop.brendly.rs
 simplivity.shoparena.pl
 simplivity.shopitsite.com
@@ -39464,7 +39450,6 @@ simplivity.vibekit.page
 simplivity.view.fast
 simplivity.vip.jelastic.cloud
 simplivity.visordeploy.com
-simplivity.vistablog.ir
 simplivity.vivenushop.com
 simplivity.vivenushop.dev
 simplivity.voati.host
@@ -41128,7 +41113,6 @@ somat.vibekit.page
 somat.view.fast
 somat.vip.jelastic.cloud
 somat.visordeploy.com
-somat.vistablog.ir
 somat.vivenushop.com
 somat.vivenushop.dev
 somat.voati.host
@@ -41984,7 +41968,6 @@ stmntgrooming.merck
 stmntgrooming.metaaiusercontent.com
 stmntgrooming.meteorapp.com
 stmntgrooming.meticulous-preview.app
-stmntgrooming.mil.tm
 stmntgrooming.minisite.ms
 stmntgrooming.mk
 stmntgrooming.mkm.fan
@@ -42079,6 +42062,7 @@ stmntgrooming.notebook.ap-southeast-3.sagemaker.aws
 stmntgrooming.notebook.ap-southeast-4.sagemaker.aws
 stmntgrooming.notebook.ca-central-1.sagemaker.aws
 stmntgrooming.notebook.ca-west-1.sagemaker.aws
+stmntgrooming.notebook.cn-north-1.sagemaker.com.cn
 stmntgrooming.notebook.cn-northwest-1.sagemaker.com.cn
 stmntgrooming.notebook.eu-central-1.sagemaker.aws
 stmntgrooming.notebook.eu-central-2.sagemaker.aws
@@ -42765,7 +42749,6 @@ stmntgrooming.vibekit.page
 stmntgrooming.view.fast
 stmntgrooming.vip.jelastic.cloud
 stmntgrooming.visordeploy.com
-stmntgrooming.vistablog.ir
 stmntgrooming.vivenushop.com
 stmntgrooming.vivenushop.dev
 stmntgrooming.voati.host
@@ -43113,7 +43096,6 @@ stopaq.consent-portal.bedrock-agentcore.us-west-2.amazonaws.com
 stopaq.convex.app
 stopaq.convex.cloud
 stopaq.convex.site
-stopaq.corespeed.app
 stopaq.craft.me
 stopaq.crbts.app
 stopaq.crd.co
@@ -43565,6 +43547,7 @@ stopaq.merck
 stopaq.metaaiusercontent.com
 stopaq.meteorapp.com
 stopaq.meticulous-preview.app
+stopaq.mil.tm
 stopaq.minisite.ms
 stopaq.mkm.fan
 stopaq.mocha.app
@@ -44340,7 +44323,6 @@ stopaq.vibekit.page
 stopaq.view.fast
 stopaq.vip.jelastic.cloud
 stopaq.visordeploy.com
-stopaq.vistablog.ir
 stopaq.vivenushop.com
 stopaq.vivenushop.dev
 stopaq.voati.host
@@ -45202,6 +45184,7 @@ syoss.merck
 syoss.metaaiusercontent.com
 syoss.meteorapp.com
 syoss.meticulous-preview.app
+syoss.mil.tm
 syoss.minisite.ms
 syoss.mkm.fan
 syoss.mocha.app
@@ -45994,7 +45977,6 @@ syoss.vibekit.page
 syoss.view.fast
 syoss.vip.jelastic.cloud
 syoss.visordeploy.com
-syoss.vistablog.ir
 syoss.vivenushop.com
 syoss.vivenushop.dev
 syoss.vn
@@ -46442,6 +46424,7 @@ taft.emrappui-prod.ap-southeast-3.amazonaws.com
 taft.emrappui-prod.ap-southeast-4.amazonaws.com
 taft.emrappui-prod.ca-central-1.amazonaws.com
 taft.emrappui-prod.ca-west-1.amazonaws.com
+taft.emrappui-prod.cn-north-1.amazonaws.com.cn
 taft.emrappui-prod.cn-northwest-1.amazonaws.com.cn
 taft.emrappui-prod.eu-central-1.amazonaws.com
 taft.emrappui-prod.eu-central-2.amazonaws.com
@@ -46626,7 +46609,6 @@ taft.go.amba.host
 taft.googleapis.com
 taft.googlecode.com
 taft.goupile.fr
-taft.gov.ir
 taft.gov.mu
 taft.gr
 taft.grafana-dev.net
@@ -47171,8 +47153,6 @@ taft.s3-accesspoint.us-gov-west-1.amazonaws.com
 taft.s3-accesspoint.us-west-1.amazonaws.com
 taft.s3-accesspoint.us-west-2.amazonaws.com
 taft.s3-ap-east-1.amazonaws.com
-taft.s3-ap-northeast-1.amazonaws.com
-taft.s3-ap-northeast-2.amazonaws.com
 taft.s3-ap-northeast-3.amazonaws.com
 taft.s3-ap-south-1.amazonaws.com
 taft.s3-ap-southeast-1.amazonaws.com
@@ -47496,12 +47476,15 @@ taft.studio
 taft.studio-fips.us-gov-east-1.sagemaker.aws
 taft.studio-fips.us-gov-west-1.sagemaker.aws
 taft.studio.af-south-1.sagemaker.aws
+taft.studio.ap-east-1.sagemaker.aws
 taft.studio.ap-northeast-1.sagemaker.aws
 taft.studio.ap-northeast-2.sagemaker.aws
 taft.studio.ap-northeast-3.sagemaker.aws
 taft.studio.ap-south-1.sagemaker.aws
 taft.studio.ap-southeast-1.sagemaker.aws
 taft.studio.ap-southeast-2.sagemaker.aws
+taft.studio.ap-southeast-3.sagemaker.aws
+taft.studio.ca-central-1.sagemaker.aws
 taft.studio.cn-north-1.sagemaker.com.cn
 taft.studio.cn-northwest-1.sagemaker.com.cn
 taft.studio.eu-central-1.sagemaker.aws
@@ -47624,7 +47607,6 @@ taft.vibekit.page
 taft.view.fast
 taft.vip.jelastic.cloud
 taft.visordeploy.com
-taft.vistablog.ir
 taft.vivenushop.com
 taft.vivenushop.dev
 taft.voati.host
@@ -48298,7 +48280,6 @@ tangit.ipfs.storacha.link
 tangit.ipfs.w3s.link
 tangit.ipv64.de
 tangit.ipv64.net
-tangit.ir
 tangit.iran.liara.run
 tangit.is-a-fullstack.dev
 tangit.is-a.dev
@@ -48719,7 +48700,6 @@ tangit.s3-accesspoint.ap-southeast-4.amazonaws.com
 tangit.s3-accesspoint.ap-southeast-5.amazonaws.com
 tangit.s3-accesspoint.ca-central-1.amazonaws.com
 tangit.s3-accesspoint.ca-west-1.amazonaws.com
-tangit.s3-accesspoint.cn-north-1.amazonaws.com.cn
 tangit.s3-accesspoint.cn-northwest-1.amazonaws.com.cn
 tangit.s3-accesspoint.dualstack.af-south-1.amazonaws.com
 tangit.s3-accesspoint.dualstack.ap-east-1.amazonaws.com
@@ -49217,7 +49197,6 @@ tangit.vibekit.page
 tangit.view.fast
 tangit.vip.jelastic.cloud
 tangit.visordeploy.com
-tangit.vistablog.ir
 tangit.vivenushop.com
 tangit.vivenushop.dev
 tangit.voati.host
@@ -49725,6 +49704,7 @@ technomelt.emrstudio-prod.ap-southeast-4.amazonaws.com
 technomelt.emrstudio-prod.ca-central-1.amazonaws.com
 technomelt.emrstudio-prod.ca-west-1.amazonaws.com
 technomelt.emrstudio-prod.cn-north-1.amazonaws.com.cn
+technomelt.emrstudio-prod.cn-northwest-1.amazonaws.com.cn
 technomelt.emrstudio-prod.eu-central-1.amazonaws.com
 technomelt.emrstudio-prod.eu-central-2.amazonaws.com
 technomelt.emrstudio-prod.eu-north-1.amazonaws.com
@@ -50683,6 +50663,7 @@ technomelt.studio.af-south-1.sagemaker.aws
 technomelt.studio.ap-east-1.sagemaker.aws
 technomelt.studio.ap-northeast-1.sagemaker.aws
 technomelt.studio.ap-northeast-2.sagemaker.aws
+technomelt.studio.ap-northeast-3.sagemaker.aws
 technomelt.studio.ap-south-1.sagemaker.aws
 technomelt.studio.ap-southeast-1.sagemaker.aws
 technomelt.studio.ap-southeast-2.sagemaker.aws
@@ -50803,7 +50784,6 @@ technomelt.vibekit.page
 technomelt.view.fast
 technomelt.vip.jelastic.cloud
 technomelt.visordeploy.com
-technomelt.vistablog.ir
 technomelt.vivenushop.com
 technomelt.vivenushop.dev
 technomelt.voati.host
@@ -52429,7 +52409,6 @@ teroson.vibekit.page
 teroson.view.fast
 teroson.vip.jelastic.cloud
 teroson.visordeploy.com
-teroson.vistablog.ir
 teroson.vivenushop.com
 teroson.vivenushop.dev
 teroson.voati.host
@@ -52923,16 +52902,10 @@ www.amazon.accountants
 www.amazon.activetrail.biz
 www.amazon.actor
 www.amazon.ad
-www.amazon.adobeaemcloud.com
-www.amazon.adobeaemcloud.net
 www.amazon.adobeio-static.net
 www.amazon.adobeioruntime.net
 www.amazon.ae
 www.amazon.ae.org
-www.amazon.aem.live
-www.amazon.aem.network
-www.amazon.aem.page
-www.amazon.aem.reviews
 www.amazon.af
 www.amazon.affinitylottery.org.uk
 www.amazon.ag
@@ -52991,6 +52964,7 @@ www.amazon.appwrite.network
 www.amazon.archi
 www.amazon.army
 www.amazon.art
+www.amazon.art.br
 www.amazon.art.ec
 www.amazon.art.pl
 www.amazon.artifen.site
@@ -53793,8 +53767,6 @@ www.amazon.hf.space
 www.amazon.hiphop
 www.amazon.hiv
 www.amazon.hk
-www.amazon.hlx.live
-www.amazon.hlx.page
 www.amazon.hn
 www.amazon.hockey
 www.amazon.holdings
@@ -53839,7 +53811,6 @@ www.amazon.in.ngrok.io
 www.amazon.in.th
 www.amazon.in.ua
 www.amazon.industries
-www.amazon.info
 www.amazon.infusion-ai.cloud
 www.amazon.ink
 www.amazon.institute
@@ -53859,7 +53830,6 @@ www.amazon.ipfs.w3s.link
 www.amazon.ipv64.de
 www.amazon.ipv64.net
 www.amazon.iq
-www.amazon.ir
 www.amazon.iran.liara.run
 www.amazon.irish
 www.amazon.is
@@ -54076,7 +54046,6 @@ www.amazon.meticulous-preview.app
 www.amazon.mex.com
 www.amazon.mg
 www.amazon.miami
-www.amazon.mil.tm
 www.amazon.minisite.ms
 www.amazon.mk
 www.amazon.mk.ua
@@ -55130,7 +55099,6 @@ www.amazon.vip
 www.amazon.vip.jelastic.cloud
 www.amazon.vision
 www.amazon.visordeploy.com
-www.amazon.vistablog.ir
 www.amazon.vivenushop.com
 www.amazon.vivenushop.dev
 www.amazon.vlaanderen
